@@ -1,19 +1,14 @@
-#include "myfft.h"
 
 #include "mydefs.h"
 #include "parseargs.h"
 #include "printing.h"
 
-#include <ctype.h>
-#include <errno.h>
 #include <fftw3.h>
 #include <limits.h>
 #include <locale.h> // Optional: setlocale for decimal point
-#include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <unistd.h>
 
 int main(void)
 {

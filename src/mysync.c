@@ -4,16 +4,17 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <sys/time.h> // IWYU pragma: keep
+#include <sys/time.h>
 #include <time.h>
-#include <unistd.h>
 
 #include "myarr.h"
 #include "mydefs.h"
 #include "mysync.h"
 
+// NOLINTNEXTLINE(misc-include-cleaner): pthread.h provides pthread_mutex_t.
 static pthread_mutex_t io_mutex = PTHREAD_MUTEX_INITIALIZER;
 static pthread_mutex_t ctr_mutex = PTHREAD_MUTEX_INITIALIZER;
+// NOLINTNEXTLINE(misc-include-cleaner): pthread.h provides pthread_cond_t.
 static pthread_cond_t ctr_zero = PTHREAD_COND_INITIALIZER;
 
 static int count = 0;
@@ -109,6 +110,7 @@ static void remove_file_state(FILE* file)
         iter = iter->next;
     }
 }
+// NOLINTNEXTLINE(misc-include-cleaner): sys/time.h provides struct timeval.
 static void printTODUnlockedTime(FILE* out, struct timeval* time)
 {
     if (out == NULL || time == NULL)
@@ -332,6 +334,7 @@ void syncAppendMyarr(struct myarr* input, FILE* file)
     count++;
     thread_ctr_unlock();
 
+    // NOLINTNEXTLINE(misc-include-cleaner): pthread.h provides pthread_attr_t.
     pthread_attr_t attr;
     if (pthread_attr_init(&attr) != 0)
     {
@@ -356,6 +359,7 @@ void syncAppendMyarr(struct myarr* input, FILE* file)
         return;
     }
 
+    // NOLINTNEXTLINE(misc-include-cleaner): pthread.h provides pthread_t.
     pthread_t tid;
     const int succes = pthread_create(&tid, &attr, threadAppendMyarr, info);
     (void)pthread_attr_destroy(&attr);

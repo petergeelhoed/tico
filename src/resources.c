@@ -9,6 +9,7 @@
 #include "printing.h"
 
 #include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
+#include <alsa/pcm.h>
 #include <fftw3.h>
 #include <stdio.h>
 #include <stdlib.h>

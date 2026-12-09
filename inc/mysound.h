@@ -3,6 +3,8 @@
 #include "config.h"
 #include "myarr.h"
 #include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner) // IWYU pragma: export
+#include <alsa/mixer.h>
+#include <alsa/pcm.h>
 #include <stdint.h>
 #include <stdio.h>
 

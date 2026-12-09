@@ -3,26 +3,23 @@
 #include "config.h"
 #include "myarr.h"
 #include "mydefs.h"
-#include "myfft.h"
 #include "mysync.h"
-#include "parseargs.h"
 #include "printing.h"
 
 #include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
+#include <alsa/error.h>
+#include <alsa/mixer.h>
+#include <alsa/pcm.h>
 #include <assert.h>
 #include <ctype.h>
 #include <errno.h>
-#include <fftw3.h>
 #include <limits.h>
-#include <math.h>
 #include <poll.h>
-#include <pthread.h>
 #include <stddef.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h> // strlen, strncpy
-#include <sys/timerfd.h>
 #include <time.h>
 #include <unistd.h> // getopt, read
 
@@ -536,6 +533,7 @@ int readSamples(snd_pcm_t* cap, size_t ArrayLength, int16_t* out)
             continue;
         }
 
+        // NOLINTNEXTLINE(misc-include-cleaner): errno.h provides ESTRPIPE.
         if (got == -EPIPE || got == -ESTRPIPE)
         {
             /* XRUN or suspend */

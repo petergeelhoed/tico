@@ -5,6 +5,7 @@
 #include "mydefs.h"
 #include "printing.h"
 
+#include <asm-generic/ioctls.h>
 #include <signal.h>
 #include <stdio.h>
 #include <stdlib.h>

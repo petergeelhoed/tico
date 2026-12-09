@@ -1,12 +1,14 @@
 /* NOLINTNEXTLINE(cert-dcl37-c,cert-dcl51-cpp) */
-#define _POSIX_C_SOURCE 200809L
+#define POSIX_C_SOURCE 200809L
 
 #include "gnuplot.h"
 
 #include "mydefs.h"
 #include "stats.h"
 
+#include <asm-generic/ioctls.h>
 #include <math.h>
+#include <sched.h>
 #include <spawn.h>
 #include <stdio.h>
 #include <stdlib.h>

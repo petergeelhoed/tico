@@ -4,6 +4,7 @@
 #include "mydefs.h"
 #include "stats.h"
 
+#include <bits/time.h>
 #include <errno.h>
 #include <math.h>
 #include <spawn.h>

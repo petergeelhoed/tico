@@ -1,11 +1,8 @@
-#include "analysis.h"
 #include "appstate.h"
 #include "capture_helpers.h"
 #include "config.h"
 #include "myarr.h"
 #include "mydefs.h"
-#include "myfft.h"
-#include "mymath.h"
 #include "mysignal.h"
 #include "mysound.h"
 #include "mysync.h"
@@ -14,10 +11,10 @@
 #include "resources.h"
 
 #include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
-#include <fftw3.h>
+#include <alsa/pcm.h>
+#include <asm-generic/ioctls.h>
+#include <bits/types/sigset_t.h>
 #include <limits.h>
-#include <math.h>
-#include <signal.h>
 #include <stdint.h>
 #include <stdlib.h>
 #include <string.h>

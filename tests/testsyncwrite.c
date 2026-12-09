@@ -1,8 +1,6 @@
-#include <stdio.h>
 #include <stdlib.h>
 
 #include "myarr.h"
-#include "mydefs.h"
 #include "mysync.h"
 
 // Magic number constants

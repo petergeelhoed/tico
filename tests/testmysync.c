@@ -1,7 +1,4 @@
 #include <stdio.h>
-#include <stdlib.h>
-#include <sys/ioctl.h>
-#include <unistd.h>
 
 #include "myarr.h"
 #include "mysync.h"

@@ -9,6 +9,7 @@
 #include "printing.h"
 
 #include <alsa/asoundlib.h>
+#include <assert.h>
 #include <ctype.h>
 #include <errno.h>
 #include <fftw3.h>
@@ -18,6 +19,7 @@
 #include <pthread.h>
 #include <stddef.h>
 #include <stdint.h>
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h> // strlen, strncpy
 #include <sys/timerfd.h>

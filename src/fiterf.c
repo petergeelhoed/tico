@@ -1,5 +1,7 @@
 #include "erf.h"
+#include "myarr.h"
 #include "mymath.h"
+#include "stats.h"
 
 #include <errno.h>
 #include <math.h>

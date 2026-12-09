@@ -1,6 +1,9 @@
 #pragma once
 #include "config.h"
 
+#include <stddef.h>
+#include <stdio.h>
+
 /**
  * Parses command line arguments and fills the CapConfig struct.
  * Also provides utility functions for checking and parsing arguments.

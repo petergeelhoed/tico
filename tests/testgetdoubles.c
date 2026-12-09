@@ -5,6 +5,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "mydefs.h"
 #include "parseargs.h"
 
 static void printResult(const char* label,

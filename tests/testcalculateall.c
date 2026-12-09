@@ -5,6 +5,7 @@
 #include <unistd.h>
 
 #include "analysis.h"
+#include "mydefs.h"
 #include "parseargs.h"
 
 #ifndef TEST_DATA_DIR

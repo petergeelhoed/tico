@@ -3,8 +3,10 @@
 #include <stdlib.h>
 
 #include "capture_helpers.h"
+#include "config.h"
 #include "myarr.h"
 #include "mydefs.h"
+#include "resources.h"
 
 // Meaningful constants for magic numbers
 #define CAPTURE_CVALUE 8

@@ -2,6 +2,7 @@
 
 #include "capture_helpers.h"
 #include "myarr.h"
+#include "resources.h"
 
 // Magic number constants
 #define DERIVATIVE_ARRAY_LENGTH 5

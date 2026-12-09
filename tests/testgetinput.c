@@ -1,3 +1,4 @@
+#include "mydefs.h"
 #include "mymath.h"
 #include "parseargs.h"
 

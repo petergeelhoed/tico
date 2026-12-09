@@ -3,6 +3,7 @@
 #include "capture_helpers.h"
 #include "config.h"
 #include "myarr.h"
+#include "mydefs.h"
 #include "myfft.h"
 #include "mymath.h"
 #include "mysignal.h"
@@ -16,8 +17,10 @@
 #include <fftw3.h>
 #include <limits.h>
 #include <math.h>
+#include <signal.h>
 #include <stdint.h>
 #include <stdlib.h>
+#include <string.h>
 #include <sys/ioctl.h>
 #include <unistd.h>
 

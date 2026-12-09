@@ -7,7 +7,9 @@
 #include <ctype.h>
 #include <errno.h>
 #include <fftw3.h>
+#include <getopt.h>
 #include <math.h>
+#include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
 

@@ -1,5 +1,6 @@
 #include "config.h"
 #include "mysound.h"
+#include <alsa/asoundlib.h>
 #include <stdio.h>
 
 int main(void)

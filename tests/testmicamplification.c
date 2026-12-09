@@ -1,6 +1,6 @@
 #include "config.h"
 #include "mysound.h"
-#include <alsa/asoundlib.h>
+#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
 #include <stdio.h>
 
 int main(void)

@@ -1,6 +1,6 @@
 #pragma once
 #include "mydefs.h"
-#include <alsa/asoundlib.h>
+#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
 #include <stdio.h>
 
 /** @brief Configuration parameters for the capture process. */

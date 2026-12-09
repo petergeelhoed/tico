@@ -7,7 +7,7 @@
 #include "parseargs.h"
 #include "printing.h"
 
-#include <alsa/asoundlib.h>
+#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
 #include <errno.h>
 #include <getopt.h>
 #include <poll.h>

@@ -13,7 +13,7 @@
 #include "printing.h"
 #include "resources.h"
 
-#include <alsa/asoundlib.h>
+#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
 #include <fftw3.h>
 #include <limits.h>
 #include <math.h>

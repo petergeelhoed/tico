@@ -2,7 +2,7 @@
 
 #include "config.h"
 #include "myarr.h"
-#include <alsa/asoundlib.h> // IWYU pragma: export
+#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner) // IWYU pragma: export
 #include <stdint.h>
 #include <stdio.h>
 

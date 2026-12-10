@@ -1,6 +1,7 @@
 #pragma once
 #include "mydefs.h"
-#include <alsa/asoundlib.h>
+#include <alsa/asoundlib.h> // IWYU pragma: keep
+#include <alsa/pcm.h>
 #include <stdio.h>
 
 /** @brief Configuration parameters for the capture process. */

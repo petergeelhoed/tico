@@ -3,6 +3,9 @@
 #include "config.h"
 #include "myarr.h"
 #include <alsa/asoundlib.h> // IWYU pragma: export
+#include <alsa/mixer.h>
+#include <alsa/pcm.h>
+#include <stdint.h>
 #include <stdio.h>
 
 /** @brief Tracks automatic audio-level adjustment and clipping statistics. */

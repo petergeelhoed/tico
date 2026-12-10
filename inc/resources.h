@@ -5,6 +5,7 @@
 
 #include "fftw3.h"
 
+#include <stddef.h>
 #include <stdint.h>
 
 /** @brief Struct to hold all the resources needed for the application. */

@@ -1,4 +1,4 @@
-#include "mymath.h"
+#include "mydefs.h"
 #include "parseargs.h"
 
 #include <limits.h>

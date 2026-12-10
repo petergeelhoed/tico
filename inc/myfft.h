@@ -3,6 +3,7 @@
 #include "myarr.h"
 
 #include <fftw3.h>
+#include <stddef.h>
 /**
  * @defgroup myfft Myfft Library
  * FFT and filter utilities.

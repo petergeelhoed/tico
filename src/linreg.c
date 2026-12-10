@@ -3,7 +3,7 @@
 #include "printing.h"
 
 #include <math.h>
-#include <stdlib.h>
+#include <stdio.h>
 // this gives intercept liniar weight , not intercept squared one like gnuplot
 // or matlinreg from mymath
 int main(void)

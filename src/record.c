@@ -1,21 +1,20 @@
 #include "config.h"
 #include "myarr.h"
 #include "mydefs.h"
-#include "myfft.h"
 #include "mysound.h"
 #include "mysync.h"
 #include "parseargs.h"
 #include "printing.h"
 
-#include <alsa/asoundlib.h>
-#include <errno.h>
+#include <alsa/asoundlib.h> // IWYU pragma: keep
+#include <alsa/pcm.h>
+#include <bits/getopt_core.h>
 #include <poll.h>
 #include <stdint.h> // uint64_t
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h> // strlen, strncpy
-#include <sys/timerfd.h>
 #include <time.h>
-#include <unistd.h> // getopt, read
 /* -------------------- Capture Context -------------------- */
 
 /* -------------------- Main -------------------- */

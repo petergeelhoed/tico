@@ -3,6 +3,8 @@
 #include "config.h"
 #include "myarr.h"
 #include "resources.h"
+#include <stddef.h>
+#include <stdio.h>
 
 /** @brief Tracks tick and shift positions while processing capture data. */
 typedef struct

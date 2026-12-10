@@ -5,7 +5,6 @@
 #include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
-#include <unistd.h>
 
 #define INIT_ARRSIZE 10
 #define BUFFER_SIZE 512

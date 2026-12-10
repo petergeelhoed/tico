@@ -1,7 +1,7 @@
 #pragma once
 #include "appstate.h"
 
-#include <signal.h> // IWYU pragma: export
+#include <bits/types/sigset_t.h>
 
 /**
  * @defgroup mysignal Mysignal Library
@@ -40,6 +40,6 @@ void setSignalAction(struct AppState* appState);
  * the SIGINT and SIGWINCH signals. The function will modify this structure to
  * include the blocked signals.
  */
-void setupBlockSignals(sigset_t* new_set); // NOLINT(misc-include-cleaner)
+void setupBlockSignals(sigset_t* new_set);
 
 /** @} */

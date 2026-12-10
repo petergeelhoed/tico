@@ -1,10 +1,8 @@
-#include "analysis.h"
 #include "appstate.h"
 #include "capture_helpers.h"
 #include "config.h"
 #include "myarr.h"
-#include "myfft.h"
-#include "mymath.h"
+#include "mydefs.h"
 #include "mysignal.h"
 #include "mysound.h"
 #include "mysync.h"
@@ -12,12 +10,14 @@
 #include "printing.h"
 #include "resources.h"
 
-#include <alsa/asoundlib.h>
-#include <fftw3.h>
+#include <alsa/asoundlib.h> // IWYU pragma: keep
+#include <alsa/pcm.h>
+#include <asm-generic/ioctls.h>
+#include <bits/types/sigset_t.h>
 #include <limits.h>
-#include <math.h>
 #include <stdint.h>
 #include <stdlib.h>
+#include <string.h>
 #include <sys/ioctl.h>
 #include <unistd.h>
 

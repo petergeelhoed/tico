@@ -1,6 +1,7 @@
 #include "erf.h"
 
 #include "compare.h"
+#include "stats.h"
 
 #include <math.h>
 #include <stdint.h>

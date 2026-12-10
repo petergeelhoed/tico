@@ -555,5 +555,3 @@ int shiftHalf(size_t value, size_t ArrayLength)
     return ((int)value + (int)ArrayLength / 2) % (int)(ArrayLength) -
            (int)(ArrayLength / 2);
 }
-
-#include "modsigned.h"

@@ -1,11 +1,7 @@
-#include <alsa/asoundlib.h>
-#include <fftw3.h>
-#include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 
 #include "crosscorint.h"
-#include "myfft.h"
 // Magic number constants
 #define CROSSCOR_ARRAY_LENGTH 20
 #define CROSSCOR_INDEX_1 4

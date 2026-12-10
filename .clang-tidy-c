@@ -4,7 +4,6 @@ Checks: >
   clang-analyzer-*,
   -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,
   misc-*,
-  -misc-include-cleaner,
   performance-*,
   portability-*,
   readability-*,

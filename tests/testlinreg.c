@@ -1,12 +1,7 @@
-#include <alsa/asoundlib.h>
-#include <fftw3.h>
-#include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "myfft.h"
 #include "mymath.h"
-#include "mysync.h"
 
 // Magic number constants
 #define FITWINDOW 14

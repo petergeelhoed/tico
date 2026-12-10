@@ -1,9 +1,11 @@
 #include "erf.h"
+#include "stats.h"
 
 #include <math.h>
 #include <stddef.h>
 #include <stdint.h>
 #include <stdio.h>
+#include <stdlib.h>
 
 #define EXPECTED_MEAN 2936.000
 #define EXPECTED_STDEV 146.106

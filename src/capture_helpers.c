@@ -1,13 +1,16 @@
 #include "capture_helpers.h"
 
 #include "analysis.h"
+#include "config.h"
 #include "modsigned.h"
+#include "myarr.h"
 #include "mydefs.h"
 #include "myfft.h"
 #include "mymath.h"
 #include "mysync.h"
 #include "parseargs.h"
 #include "printing.h"
+#include "resources.h"
 
 #include <math.h>
 #include <stdio.h>

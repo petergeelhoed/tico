@@ -21,7 +21,7 @@
 #include <stdlib.h>
 #include <string.h> // strlen, strncpy
 #include <time.h>
-#include <unistd.h> // getopt, read
+#include <unistd.h> // usleep
 
 /**
  * @brief Open the ALSA mixer and find the 'Capture' element for microphone

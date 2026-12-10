@@ -5,10 +5,10 @@
 
 #include <errno.h>
 #include <fftw3.h>
-#include <getopt.h> // NOLINT(misc-include-cleaner) umbrella header for getopt
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <unistd.h> // IWYU pragma: keep // getopt
 
 /** @brief Stores command-line options for the FFT utility. */
 typedef struct
@@ -175,7 +175,7 @@ int main(int argc, char** argv)
     Config cfg = {1, 0, 0, 0};
     int flag;
     char* endptr;
-    // NOLINTNEXTLINE(misc-include-cleaner): getopt.h provides getopt.
+    // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides getopt.
     while ((flag = getopt(argc, argv, "zplf:")) != -1)
     {
         switch (flag)
@@ -192,7 +192,7 @@ int main(int argc, char** argv)
         case 'f':
             errno = 0;
             endptr = NULL;
-            // NOLINTNEXTLINE(misc-include-cleaner): getopt.h provides getopt.
+            // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides optarg.
             long val = strtol(optarg, &endptr, DECIMAL);
             cfg.fval = (int)val;
             break;

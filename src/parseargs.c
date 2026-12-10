@@ -5,13 +5,12 @@
 #include "printing.h"
 
 #include <errno.h>
-#include <getopt.h> // NOLINT(misc-include-cleaner) umbrella header for getopt
 #include <limits.h>
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <unistd.h>
+#include <unistd.h> // IWYU pragma: keep
 
 /**
  * @brief Prints usage information for the capture program.
@@ -160,7 +159,7 @@ void parseArguments(int argc, char* argv[], CapConfig* cfg)
 {
     int flag;
     while (
-        // NOLINTNEXTLINE(misc-include-cleaner): getopt.h provides getopt.
+        // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides getopt.
         (flag = getopt(argc, argv, "b:r:z:ht:s:e:c:m:d:w:p:f:D:v:I:lj:i:")) !=
         -1)
     {
@@ -168,7 +167,7 @@ void parseArguments(int argc, char* argv[], CapConfig* cfg)
         {
         // Group 1: Integrated Numeric Parsers
         case 'j':
-            // NOLINTNEXTLINE(misc-include-cleaner): getopt.h provides getopt.
+            // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides optarg.
             enforceUint(flag, &cfg->teeth, optarg);
             break;
         case 'f':

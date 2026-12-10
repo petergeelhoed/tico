@@ -1,4 +1,3 @@
-#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
 #include <stdio.h>
 #include <stdlib.h>
 

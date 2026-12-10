@@ -6,6 +6,7 @@
 #include "printing.h"
 
 #include <asm-generic/ioctls.h>
+#include <bits/types/sigset_t.h>
 #include <signal.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -27,9 +28,7 @@ void sigintHandler(int signal)
     else if (signal == SIGWINCH)
     {
         struct winsize windowSize;
-        ioctl(STDOUT_FILENO,
-              TIOCGWINSZ,
-              &windowSize); // NOLINT(misc-include-cleaner)
+        ioctl(STDOUT_FILENO, TIOCGWINSZ, &windowSize);
         s_appState->columns = (unsigned int)windowSize.ws_col;
         print("new width %d\n", s_appState->columns);
     }
@@ -60,7 +59,7 @@ void setSignalAction(struct AppState* appState)
     }
 }
 
-void setupBlockSignals(sigset_t* new_set) // NOLINT(misc-include-cleaner)
+void setupBlockSignals(sigset_t* new_set)
 {
     struct sigaction sact;
 

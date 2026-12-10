@@ -1,6 +1,6 @@
 #pragma once
 #include "mydefs.h"
-#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
+#include <alsa/asoundlib.h> // IWYU pragma: keep
 #include <alsa/pcm.h>
 #include <stdio.h>
 

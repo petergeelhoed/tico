@@ -6,15 +6,15 @@
 #include "parseargs.h"
 #include "printing.h"
 
-#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
+#include <alsa/asoundlib.h> // IWYU pragma: keep
 #include <alsa/pcm.h>
+#include <bits/getopt_core.h>
 #include <poll.h>
 #include <stdint.h> // uint64_t
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h> // strlen, strncpy
 #include <time.h>
-#include <unistd.h> // IWYU pragma: keep
 /* -------------------- Capture Context -------------------- */
 
 /* -------------------- Main -------------------- */
@@ -28,14 +28,12 @@ int main(int argc, char* argv[])
     const char* device = NULL;
 
     int flag;
-    // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides getopt.
     while ((flag = getopt(argc, argv, "b:r:ht:d:e:c:")) != -1)
     {
         int retVal = 0;
         switch (flag)
         {
         case 'e':
-            // NOLINTNEXTLINE(misc-include-cleaner): unistd.h provides optarg.
             retVal = checkUIntArg(flag, &evalue, optarg);
             break;
         case 'd':

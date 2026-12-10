@@ -6,7 +6,7 @@
 #include "mysync.h"
 #include "printing.h"
 
-#include <alsa/asoundlib.h> //NOLINT(misc-include-cleaner)
+#include <alsa/asoundlib.h> // IWYU pragma: keep
 #include <alsa/error.h>
 #include <alsa/mixer.h>
 #include <alsa/pcm.h>
